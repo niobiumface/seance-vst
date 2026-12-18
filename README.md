@@ -2,6 +2,8 @@
 
 Tape delay with a talking board as its interface: every echo that comes back moves the planchette to the next letter and leaves a fading ghost behind. Host sync, ping-pong, wow and flutter, darkening repeats and controlled self-oscillation above 100 % feedback. 12 factory presets from SLAPBACK to POSSESSED.
 
+<img src="docs/screenshot.png" alt="Séance plugin window" width="720">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/seance/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 support or the Standalone x64 executable; Built with C++20 & JUCE · DSP unit test (dsp_test) in the repository.
 
 ## Download
